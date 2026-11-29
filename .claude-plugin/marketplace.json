@@ -1,0 +1,17 @@
+{
+  "name": "alertness-books",
+  "owner": { "name": "Alertness Books" },
+  "metadata": {
+    "description": "Free Claude skills from Alertness Books: analyze public policy like an economist, and rehearse a dissertation defense.",
+    "version": "0.2.0"
+  },
+  "plugins": [
+    {
+      "name": "cobin-toolkit",
+      "source": "./cobin-toolkit",
+      "description": "Two free skills: Policy Lens (analyze a news story, bill or program like a public policy economist: public choice, Austrian and institutional economics, law and economics, market alternatives and a Christian theology of public policy) and Defense Drill (rehearse a thesis defense against a hostile but fair examiner).",
+      "version": "0.2.0",
+      "category": "education"
+    }
+  ]
+}
