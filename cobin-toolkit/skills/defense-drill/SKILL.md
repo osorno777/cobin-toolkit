@@ -1,6 +1,6 @@
 ---
 name: defense-drill
-description: Rehearse a thesis or dissertation defense (viva) with Claude playing a hostile but fair examiner. Use when the user is a graduate student preparing a defense, proposal defense, qualifying exam or job talk and asks to be questioned, to stress-test a thesis, to practice hard questions, or to find the weak points examiners will attack.
+description: "Rehearse a thesis or dissertation defense (viva) with Claude playing a hostile but fair examiner. Use when the user is a graduate student preparing a defense, proposal defense, qualifying exam or job talk and asks to be questioned, to stress-test a thesis, to practice hard questions, or to find the weak points examiners will attack."
 argument-hint: "[your one-sentence thesis, field, and method; or paste your abstract]"
 ---
 

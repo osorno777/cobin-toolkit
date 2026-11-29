@@ -1,6 +1,6 @@
 ---
 name: policy-lens
-description: Analyze a news story, bill, regulation, subsidy, tax or government program the way a public policy economist would, in plain English: public choice and perverse incentives, Austrian economics, new institutional economics and law and economics, market-based regulation and allodial policy, and a Christian theology of public policy. Use when the user asks "who really benefits from this?", "will this policy work?", "what are the incentives here?", "why did this program fail?", or pastes an article about politics, regulation, corruption, public spending or a public scandal and wants it explained.
+description: "Analyze a news story, bill, regulation, subsidy, tax or government program the way a public policy economist would, in plain English: public choice and perverse incentives, Austrian economics, new institutional economics and law and economics, market-based regulation and allodial policy, and a Christian theology of public policy. Use when the user asks \"who really benefits from this?\", \"will this policy work?\", \"what are the incentives here?\", \"why did this program fail?\", or pastes an article about politics, regulation, corruption, public spending or a public scandal and wants it explained."
 argument-hint: "[paste the article, bill text or a short description of the policy]"
 ---
 
