@@ -2,8 +2,25 @@
   "name": "cobin-toolkit",
   "version": "0.2.0",
   "description": "Two free skills: Policy Lens (analyze a news story, bill or program like a public policy economist: public choice, Austrian and institutional economics, law and economics, market alternatives and a Christian theology of public policy) and Defense Drill (rehearse a thesis defense against a hostile but fair examiner).",
-  "author": { "name": "John M. Cobin, Ph.D.", "url": "https://alertnessbooks.com" },
+  "author": {
+    "name": "John M. Cobin, Ph.D.",
+    "url": "https://alertnessbooks.com"
+  },
   "homepage": "https://alertnessbooks.com",
+  "repository": "https://github.com/osorno777/cobin-toolkit",
+  "documentationUrl": "https://github.com/osorno777/cobin-toolkit#readme",
+  "supportUrl": "https://github.com/osorno777/cobin-toolkit/issues",
+  "privacyPolicyUrl": "https://github.com/osorno777/cobin-toolkit/blob/main/PRIVACY.md",
   "license": "MIT",
-  "keywords": ["economics", "public-policy", "public-choice", "austrian-economics", "dissertation", "thesis-defense", "law-and-economics", "christian-theology", "education"]
+  "keywords": [
+    "economics",
+    "public-policy",
+    "public-choice",
+    "austrian-economics",
+    "dissertation",
+    "thesis-defense",
+    "law-and-economics",
+    "christian-theology",
+    "education"
+  ]
 }
